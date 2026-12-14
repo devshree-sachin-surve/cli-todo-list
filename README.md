@@ -1,6 +1,8 @@
 # CLI To-Do List
 
-[https://img.shields.io/badge/Python-3.12%2B-blue] [https://img.shields.io/badge/Interface-CLI-green] [https://img.shields.io/badge/license-MIT-lightgrey]
+<img src="https://img.shields.io/badge/Python-3.12%2B-blue" alt="Python">
+<img src="https://img.shields.io/badge/Interface-CLI-green" alt="Interface">
+<img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="License">
 
 **Problem.** Beginners often need a fast, distraction-free way to manage daily tasks directly from the terminal without opening a heavy app. This Python CLI tool lets users add, edit, delete, and view tasks in an interactive menu loop.
 

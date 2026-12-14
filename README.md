@@ -5,6 +5,15 @@
 <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="License">
 
 **Problem.** Beginners often need a fast, distraction-free way to manage daily tasks directly from the terminal without opening a heavy app. This Python CLI tool lets users add, edit, delete, and view tasks in an interactive menu loop.
+## Demo
+
+<p align="center">
+  <img src="docs/demo_img_1.png" alt="Add Tasks" width="280">
+
+  <img src="docs/demo_img_2.png" alt="Edit and Validation" width="280">
+
+  <img src="docs/demo_img_3.png" alt="Print and Exit" width="280">
+</p>
 
 ## How It Works
 

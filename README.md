@@ -9,9 +9,11 @@
 
 <p align="center">
   <img src="docs/demo_img_1.png" alt="Add Tasks" width="280">
-
+</p>
+<p align="center">
   <img src="docs/demo_img_2.png" alt="Edit and Validation" width="280">
-
+</p>
+<p align="center">
   <img src="docs/demo_img_3.png" alt="Print and Exit" width="280">
 </p>
 
